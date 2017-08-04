@@ -1,3 +1,7 @@
+Note: CORS currently not being used so running into the issue mentioned https://piazza.com/class/j2963bd8jpz51j?cid=885 . Code was tested with the windows cmd workaround found in https://stackoverflow.com/questions/20035101/no-access-control-allow-origin-header-is-present-on-the-requested-resource
+
+chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
+
 # Proof of Concept
 
 The proof of concept is currently available at https://chen-joseph-webdev.herokuapp.com/project/
