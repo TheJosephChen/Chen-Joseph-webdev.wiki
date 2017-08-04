@@ -2,6 +2,9 @@ Note: CORS currently not being used so running into the issue mentioned https://
 
 chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
 
+As such, here is an imgur album of some screenshots of the tests
+https://imgur.com/a/Fty6e
+
 # Proof of Concept
 
 The proof of concept is currently available at https://chen-joseph-webdev.herokuapp.com/project/
