@@ -18,7 +18,10 @@ The Deck building API takes a specified code generated in the game this site is 
 
 # Tests
 
-1. At the Project root, click "Look up cards". A search bar appears. Test these two searches separately:
+
+1. https://chen-joseph-webdev.herokuapp.com/project/index.html#!/search
+
+At the Project root, click "Look up cards". A search bar appears. Test these two searches separately:
 
 * sister
 
@@ -26,7 +29,9 @@ The Deck building API takes a specified code generated in the game this site is 
 
 For the first search, you will be given a list of cards whose names match or contain the name searched. For the second search, you will be given a list of one card whose name matches or contains the name searched. In both cases, clicking on the name of a card will redirect you to the details page for that card.
 
-2. At the Project root, click "Submit a deck". An input bar appears. Enter the following into the input bar:
+2. https://chen-joseph-webdev.herokuapp.com/project/index.html#!/deck
+
+At the Project root, click "Submit a deck". An input bar appears. Enter the following into the input bar:
 
 * MTo0MTgsMzo0MDUsMzo0MTIsMzo0MTcsMzoxMDAyMCwzOjEwOTgxLDM6MTEwODYsMzoxOTA1MiwzOjIwMTEyLDM6MjAxMTYsMzoyMDEyMiwzOjIwMTI1LDM6MjAyMjUsMzoyMDIzNA==
 
