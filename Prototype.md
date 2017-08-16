@@ -1,9 +1,3 @@
-Note: CORS currently not being used so running into the issue mentioned https://piazza.com/class/j2963bd8jpz51j?cid=885 . Code was tested with the windows cmd workaround found in https://stackoverflow.com/questions/20035101/no-access-control-allow-origin-header-is-present-on-the-requested-resource
-
-chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
-
----
-
 Users currently have the ability to register and login but can not log out. $rootscope is being used to persist a user between pages but refreshing the browser will reset the current user and effectively log the user out.
 There are two users available for testing:
 username/password
