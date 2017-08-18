@@ -1,6 +1,6 @@
 # Preconditions: 
 1. bob exists and has created a tournament
-2. charlie exists and has joined bob's tournament
+2. charlie exists and has joined bob's tournament (testu2u)
 
 ---
 
