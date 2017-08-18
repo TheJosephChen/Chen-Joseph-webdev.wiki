@@ -1,7 +1,7 @@
 # Preconditions: 
 1. bob exists and has created a tournament
 2. charlie exists and has not joined bob's tournament
-(a tournament called testu2d should have 4/4 open slots)
+(a tournament called testu2d should have 1/1 open slots)
 
 ---
 
